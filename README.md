@@ -1,4 +1,4 @@
-# Legal Case Management System - LCMS
+# Legal Case Management System
 
 This is a web application for lawyers and clients to manage legal cases, track hearing dates, view live case analytics, and monitor case progress.
 
@@ -141,7 +141,7 @@ Open `psql` or pgAdmin and run:
 CREATE DATABASE lcms_db;
 ```
 
-### Step 2: Run the Backend (`LegalCaseBackend`)
+### Step 2: Run Backend 
 Open a terminal in `LegalCaseBackend/` and start the Spring Boot server using the included Maven Wrapper:
 
 **Windows (PowerShell / CMD):**
@@ -157,7 +157,7 @@ To run backend tests:
 .\mvnw.cmd test
 ```
 
-### Step 3: Run the Frontend (`LegalCaseFrontend/LegalCaseFrontend`)
+### Step 3: Run Frontend
 Open a second terminal in `LegalCaseFrontend/LegalCaseFrontend/`, install dependencies, and start the React development server:
 
 ```powershell
